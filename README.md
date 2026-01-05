@@ -1,0 +1,1 @@
+Inspired by [Tsoding](https://youtu.be/qjWkNZ0SXfo?si=5VEhGtmoKXnCS1_t)
